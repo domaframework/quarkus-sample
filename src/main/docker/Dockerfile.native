@@ -14,7 +14,7 @@
 # docker run -i --rm -p 8080:8080 quarkus/hibernate-orm
 #
 ###
-FROM registry.access.redhat.com/ubi8/ubi-minimal:8.10-1796106517@sha256:24b4869bae41fb3f432da1c0c098cfb6c734f856676e7a8c872b367bbc943156
+FROM registry.access.redhat.com/ubi8/ubi-minimal:8.10-1796230907@sha256:fce9262f5667a34fe42c72ccd0489f6b36c4870a19e0a54b90ec25d11e44e36a
 WORKDIR /work/
 RUN chown 1001 /work \
     && chmod "g+rwX" /work \
